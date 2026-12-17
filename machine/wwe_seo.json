@@ -1,6 +1,6 @@
 {
- "updated": 1797410438,
- "updated_human": "2026-12-16 08:40 ET",
+ "updated": 1797496837,
+ "updated_human": "2026-12-17 08:40 ET",
  "superstars": [
   {
    "id": "tamina",
@@ -114,24 +114,24 @@
    "id": "jackson-drake",
    "name": "Jackson Drake",
    "status": "unscanned",
-   "scanned_at": 1796892038,
-   "top10_views": 3042069457,
-   "median_views": 81449317,
+   "scanned_at": 1797496742,
+   "top10_views": 3099626718,
+   "median_views": 92637191,
    "video_count": 10,
    "top_terms": [
-    "toosie",
-    "slide",
     "god's",
     "plan",
+    "toosie",
+    "slide",
     "official",
     "music",
     "video",
-    "janice"
+    "kendrick"
    ],
    "best_video": {
     "title": "Drake - God's Plan",
     "channel": "DrakeVEVO",
-    "views": 1738494451,
+    "views": 1740240796,
     "published": "2018-02-17",
     "id": "xpVfcZ0ZcFM"
    },
@@ -251,55 +251,28 @@
    "id": "kane",
    "name": "Kane",
    "status": "unscanned",
-   "scanned_at": 1796978397,
-   "top10_views": 1634304713,
-   "median_views": 151628426,
+   "scanned_at": 1797496829,
+   "top10_views": 1574453526,
+   "median_views": 129288462,
    "video_count": 10,
    "top_terms": [
     "royal",
     "rumble",
-    "team",
-    "elimination",
     "cena",
+    "team",
+    "john",
     "survivor",
     "series",
-    "braun"
+    "undertaker"
    ],
    "best_video": {
     "title": "FULL MATCH: John Cena & The Rock vs. The Miz & R-Truth: Survivor Series 2011",
     "channel": "WWE",
-    "views": 285944733,
+    "views": 286299470,
     "published": "2020-11-22",
     "id": "ChiLWi-mBvU"
    },
    "rank": 10
-  },
-  {
-   "id": "sting",
-   "name": "Sting",
-   "status": "unscanned",
-   "scanned_at": 1796978374,
-   "top10_views": 1537758827,
-   "median_views": 106621520,
-   "video_count": 10,
-   "top_terms": [
-    "cena",
-    "team",
-    "randy",
-    "orton",
-    "john",
-    "brock",
-    "lesnar",
-    "raw"
-   ],
-   "best_video": {
-    "title": "Randy Orton makes it personal with Triple H",
-    "channel": "WWE",
-    "views": 331803101,
-    "published": "2013-10-20",
-    "id": "FYCCs4cpKqw"
-   },
-   "rank": 11
   },
   {
    "id": "logan-paul",
@@ -325,8 +298,35 @@
     "published": "2017-07-10",
     "id": "oeCytho8wq4"
    },
-   "rank": 12,
+   "rank": 11,
    "scanned_at": 1797237520
+  },
+  {
+   "id": "sting",
+   "name": "Sting",
+   "status": "unscanned",
+   "scanned_at": 1797496805,
+   "top10_views": 1515455391,
+   "median_views": 106644694,
+   "video_count": 10,
+   "top_terms": [
+    "cena",
+    "team",
+    "top",
+    "randy",
+    "orton",
+    "john",
+    "raw",
+    "authority"
+   ],
+   "best_video": {
+    "title": "Randy Orton makes it personal with Triple H",
+    "channel": "WWE",
+    "views": 331824973,
+    "published": "2013-10-20",
+    "id": "FYCCs4cpKqw"
+   },
+   "rank": 12
   },
   {
    "id": "kyoki",
@@ -356,6 +356,33 @@
    "rank": 13
   },
   {
+   "id": "batista",
+   "name": "Batista",
+   "status": "unscanned",
+   "scanned_at": 1797496795,
+   "top10_views": 1490162926,
+   "median_views": 104751222,
+   "video_count": 10,
+   "top_terms": [
+    "amado",
+    "anos",
+    "amor",
+    "simone",
+    "simaria",
+    "folha",
+    "seca",
+    "kell"
+   ],
+   "best_video": {
+    "title": "Amado Batista & Simone & Simaria - Folha Seca (Amado Batista 44 Anos)",
+    "channel": "Midas Music",
+    "views": 444874863,
+    "published": "2019-10-30",
+    "id": "auF-ZZQmNRY"
+   },
+   "rank": 14
+  },
+  {
    "id": "the-bar",
    "name": "The Bar",
    "status": "unscanned",
@@ -380,33 +407,6 @@
     "views": 425917542,
     "published": "2024-04-12",
     "id": "t7bQwwqW-Hc"
-   },
-   "rank": 14
-  },
-  {
-   "id": "batista",
-   "name": "Batista",
-   "status": "unscanned",
-   "scanned_at": 1796978364,
-   "top10_views": 1409848147,
-   "median_views": 85634624,
-   "video_count": 10,
-   "top_terms": [
-    "amado",
-    "anos",
-    "casa",
-    "simone",
-    "simaria",
-    "folha",
-    "seca",
-    "kell"
-   ],
-   "best_video": {
-    "title": "Amado Batista & Simone & Simaria - Folha Seca (Amado Batista 44 Anos)",
-    "channel": "Midas Music",
-    "views": 444125643,
-    "published": "2019-10-30",
-    "id": "auF-ZZQmNRY"
    },
    "rank": 15
   },
@@ -466,39 +466,12 @@
    "rank": 17
   },
   {
-   "id": "the-undertaker",
-   "name": "The Undertaker",
-   "status": "unscanned",
-   "scanned_at": 1796978350,
-   "top10_views": 1339054953,
-   "median_views": 107444647,
-   "video_count": 10,
-   "top_terms": [
-    "royal",
-    "rumble",
-    "brock",
-    "lesnar",
-    "raw",
-    "roman",
-    "reigns",
-    "holds"
-   ],
-   "best_video": {
-    "title": "FULL MATCH: John Cena & The Rock vs. The Miz & R-Truth: Survivor Series 2011",
-    "channel": "WWE",
-    "views": 285944733,
-    "published": "2020-11-22",
-    "id": "ChiLWi-mBvU"
-   },
-   "rank": 18
-  },
-  {
    "id": "ric-flair",
    "name": "Ric Flair",
    "status": "unscanned",
-   "scanned_at": 1796978357,
-   "top10_views": 1315973127,
-   "median_views": 32130531,
+   "scanned_at": 1797496788,
+   "top10_views": 1323087817,
+   "median_views": 32153251,
    "video_count": 10,
    "top_terms": [
     "drip",
@@ -507,17 +480,17 @@
     "boomin",
     "official",
     "remix",
-    "raw",
-    "music"
+    "music",
+    "video"
    ],
    "best_video": {
     "title": "21 Savage, Offset, Metro Boomin - Ric Flair Drip (Official Music Video)",
     "channel": "21SavageVEVO",
-    "views": 566541741,
+    "views": 567174532,
     "published": "2018-03-01",
     "id": "LPTlvQ1Zet0"
    },
-   "rank": 19
+   "rank": 18
   },
   {
    "id": "braun-strowman",
@@ -544,7 +517,7 @@
     "published": "2020-01-04",
     "id": "c3AMvyW8yAI"
    },
-   "rank": 20
+   "rank": 19
   },
   {
    "id": "brock-lesnar",
@@ -570,7 +543,7 @@
     "published": "2012-04-10",
     "id": "kU553MOaBdM"
    },
-   "rank": 21,
+   "rank": 20,
    "scanned_at": 1797237525
   },
   {
@@ -597,8 +570,35 @@
     "published": "2018-11-07",
     "id": "aXlCC8HCFMc"
    },
-   "rank": 22,
+   "rank": 21,
    "scanned_at": 1797237523
+  },
+  {
+   "id": "the-undertaker",
+   "name": "The Undertaker",
+   "status": "unscanned",
+   "scanned_at": 1797496780,
+   "top10_views": 1179617687,
+   "median_views": 107449767,
+   "video_count": 10,
+   "top_terms": [
+    "royal",
+    "rumble",
+    "raw",
+    "brock",
+    "lesnar",
+    "november",
+    "roman",
+    "reigns"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - 2017 Royal Rumble Match: Royal Rumble 2017",
+    "channel": "WWE",
+    "views": 188894458,
+    "published": "2020-01-04",
+    "id": "c3AMvyW8yAI"
+   },
+   "rank": 22
   },
   {
    "id": "triple-h",
@@ -739,33 +739,6 @@
    "rank": 27
   },
   {
-   "id": "edge",
-   "name": "Edge",
-   "status": "unscanned",
-   "scanned_at": 1796978366,
-   "top10_views": 970396112,
-   "median_views": 75971474,
-   "video_count": 10,
-   "top_terms": [
-    "royal",
-    "rumble",
-    "wrestlemania",
-    "triple",
-    "title",
-    "john",
-    "cena",
-    "show"
-   ],
-   "best_video": {
-    "title": "FULL MATCH - 2020 Men\u2019s Royal Rumble Match: Royal Rumble 2020",
-    "channel": "WWE",
-    "views": 177685992,
-    "published": "2021-01-31",
-    "id": "sZX4MmdXPRA"
-   },
-   "rank": 28
-  },
-  {
    "id": "john-cena",
    "name": "John Cena",
    "status": "legend",
@@ -789,7 +762,7 @@
     "published": "2020-11-22",
     "id": "ChiLWi-mBvU"
    },
-   "rank": 29,
+   "rank": 28,
    "scanned_at": 1797237518
   },
   {
@@ -818,7 +791,7 @@
     "published": "2018-11-07",
     "id": "aXlCC8HCFMc"
    },
-   "rank": 30
+   "rank": 29
   },
   {
    "id": "the-miz",
@@ -844,7 +817,7 @@
     "published": "2020-11-22",
     "id": "ChiLWi-mBvU"
    },
-   "rank": 31,
+   "rank": 30,
    "scanned_at": 1797237532
   },
   {
@@ -872,7 +845,7 @@
     "published": "2011-08-12",
     "id": "BoEKWtgJQAU"
    },
-   "rank": 32
+   "rank": 31
   },
   {
    "id": "shane-mcmahon",
@@ -898,6 +871,33 @@
     "views": 184703151,
     "published": "2018-11-07",
     "id": "aXlCC8HCFMc"
+   },
+   "rank": 32
+  },
+  {
+   "id": "goldberg",
+   "name": "Goldberg",
+   "status": "unscanned",
+   "scanned_at": 1797496803,
+   "top10_views": 879621536,
+   "median_views": 67021805,
+   "video_count": 10,
+   "top_terms": [
+    "playlist",
+    "brock",
+    "lesnar",
+    "royal",
+    "rumble",
+    "every",
+    "since",
+    "return"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - 2017 Royal Rumble Match: Royal Rumble 2017",
+    "channel": "WWE",
+    "views": 188894458,
+    "published": "2020-01-04",
+    "id": "c3AMvyW8yAI"
    },
    "rank": 33
   },
@@ -1014,28 +1014,55 @@
    "id": "niko-vance",
    "name": "Niko Vance",
    "status": "unscanned",
-   "scanned_at": 1796892024,
-   "top10_views": 834239523,
-   "median_views": 179328,
+   "scanned_at": 1797496728,
+   "top10_views": 835700304,
+   "median_views": 195348,
    "video_count": 10,
    "top_terms": [
     "izzi",
     "dame",
-    "nxt",
     "nico",
     "vinz",
     "wrong",
-    "shawn",
-    "spears"
+    "what",
+    "every",
+    "gta"
    ],
    "best_video": {
     "title": "Nico & Vinz - Am I Wrong [Official Music Video]",
     "channel": "Nico & Vinz",
-    "views": 765330601,
+    "views": 765957614,
     "published": "2013-06-20",
     "id": "bg1sT4ILG0w"
    },
    "rank": 38
+  },
+  {
+   "id": "edge",
+   "name": "Edge",
+   "status": "unscanned",
+   "scanned_at": 1797496798,
+   "top10_views": 835409984,
+   "median_views": 54777789,
+   "video_count": 10,
+   "top_terms": [
+    "royal",
+    "rumble",
+    "title",
+    "wrestlemania",
+    "john",
+    "cena",
+    "show",
+    "dec"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - 2020 Men\u2019s Royal Rumble Match: Royal Rumble 2020",
+    "channel": "WWE",
+    "views": 177851607,
+    "published": "2021-01-31",
+    "id": "sZX4MmdXPRA"
+   },
+   "rank": 39
   },
   {
    "id": "rey-mysterio",
@@ -1061,7 +1088,7 @@
     "published": "2013-12-20",
     "id": "_TT7PlX5PCQ"
    },
-   "rank": 39,
+   "rank": 40,
    "scanned_at": 1797237540
   },
   {
@@ -1088,7 +1115,7 @@
     "published": "2018-11-06",
     "id": "gD7qJ3TW1jw"
    },
-   "rank": 40,
+   "rank": 41,
    "scanned_at": 1797237535
   },
   {
@@ -1115,33 +1142,6 @@
     "views": 166921417,
     "published": "2007-04-18",
     "id": "fX5USg8_1gA"
-   },
-   "rank": 41
-  },
-  {
-   "id": "big-show",
-   "name": "Big Show",
-   "status": "unscanned",
-   "scanned_at": 1796978395,
-   "top10_views": 748329668,
-   "median_views": 54750421,
-   "video_count": 10,
-   "top_terms": [
-    "team",
-    "raw",
-    "cena",
-    "money",
-    "bank",
-    "title",
-    "face",
-    "wrestlemania"
-   ],
-   "best_video": {
-    "title": "FULL MATCH - Team Cena vs. Team Authority - Elimination Tag Team Match: Survivor Series 2014",
-    "channel": "WWE",
-    "views": 214050770,
-    "published": "2018-11-06",
-    "id": "gD7qJ3TW1jw"
    },
    "rank": 42
   },
@@ -1173,33 +1173,6 @@
    "rank": 43
   },
   {
-   "id": "goldberg",
-   "name": "Goldberg",
-   "status": "unscanned",
-   "scanned_at": 1796978371,
-   "top10_views": 735415495,
-   "median_views": 53742672,
-   "video_count": 10,
-   "top_terms": [
-    "playlist",
-    "brock",
-    "lesnar",
-    "every",
-    "since",
-    "return",
-    "alexa",
-    "survivor"
-   ],
-   "best_video": {
-    "title": "Every Goldberg match since his return: WWE Playlist",
-    "channel": "WWE",
-    "views": 173702928,
-    "published": "2019-09-19",
-    "id": "kt8FyEv_WNk"
-   },
-   "rank": 44
-  },
-  {
    "id": "mr-perfect",
    "name": "Mr. Perfect",
    "status": "unscanned",
@@ -1224,7 +1197,7 @@
     "published": "2015-01-10",
     "id": "TIOZUdc0aL8"
    },
-   "rank": 45
+   "rank": 44
   },
   {
    "id": "bray-wyatt",
@@ -1250,6 +1223,33 @@
     "views": 184724436,
     "published": "2018-11-07",
     "id": "aXlCC8HCFMc"
+   },
+   "rank": 45
+  },
+  {
+   "id": "big-show",
+   "name": "Big Show",
+   "status": "unscanned",
+   "scanned_at": 1797496827,
+   "top10_views": 616909866,
+   "median_views": 54777789,
+   "video_count": 10,
+   "top_terms": [
+    "raw",
+    "cena",
+    "triple",
+    "money",
+    "bank",
+    "title",
+    "face",
+    "wrestlemania"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - Big Show vs. The Great Khali: Backlash 2008",
+    "channel": "WWE",
+    "views": 102001576,
+    "published": "2020-04-22",
+    "id": "0R-pFCyOuSE"
    },
    "rank": 46
   },
@@ -1364,33 +1364,6 @@
    "rank": 50
   },
   {
-   "id": "chris-jericho",
-   "name": "Chris Jericho",
-   "status": "unscanned",
-   "scanned_at": 1796978392,
-   "top10_views": 536125295,
-   "median_views": 17539276,
-   "video_count": 10,
-   "top_terms": [
-    "raw",
-    "roman",
-    "reigns",
-    "survivor",
-    "series",
-    "jan",
-    "traditional",
-    "tag"
-   ],
-   "best_video": {
-    "title": "FULL MATCH - 5-on-5 Traditional Survivor Series Tag Team Elimination Match: Survivor Series 2016",
-    "channel": "WWE",
-    "views": 184703151,
-    "published": "2018-11-07",
-    "id": "aXlCC8HCFMc"
-   },
-   "rank": 51
-  },
-  {
    "id": "aj-styles",
    "name": "AJ Styles",
    "status": "active",
@@ -1414,7 +1387,7 @@
     "published": "2018-11-07",
     "id": "aXlCC8HCFMc"
    },
-   "rank": 52,
+   "rank": 51,
    "scanned_at": 1797237557
   },
   {
@@ -1441,7 +1414,7 @@
     "published": "2020-11-14",
     "id": "cIivnffFgl4"
    },
-   "rank": 53,
+   "rank": 52,
    "scanned_at": 1797237547
   },
   {
@@ -1469,7 +1442,7 @@
     "published": "2009-06-17",
     "id": "kemivUKb4f4"
    },
-   "rank": 54
+   "rank": 53
   },
   {
    "id": "drew-mcintyre",
@@ -1495,35 +1468,35 @@
     "published": "2021-01-31",
     "id": "sZX4MmdXPRA"
    },
-   "rank": 55,
+   "rank": 54,
    "scanned_at": 1797237550
   },
   {
    "id": "kurt-angle",
    "name": "Kurt Angle",
    "status": "unscanned",
-   "scanned_at": 1796978369,
-   "top10_views": 445866106,
-   "median_views": 30026460,
+   "scanned_at": 1797496800,
+   "top10_views": 445939033,
+   "median_views": 30053283,
    "video_count": 10,
    "top_terms": [
-    "brock",
-    "lesnar",
     "raw",
     "undertaker",
+    "brock",
+    "lesnar",
     "title",
-    "summerslam",
-    "challenge",
-    "got"
+    "got",
+    "ronda",
+    "rousey"
    ],
    "best_video": {
     "title": "FULL MATCH - Ronda Rousey & Kurt Angle vs. Triple H & Stephanie: WrestleMania 34",
     "channel": "WWE",
-    "views": 140063569,
+    "views": 140226421,
     "published": "2020-03-28",
     "id": "d8WLXyX-jn4"
    },
-   "rank": 56
+   "rank": 55
   },
   {
    "id": "la-knight",
@@ -1549,7 +1522,7 @@
     "published": "2026-04-07",
     "id": "9mvJPTiuiQg"
    },
-   "rank": 57,
+   "rank": 56,
    "scanned_at": 1797237552
   },
   {
@@ -1576,7 +1549,7 @@
     "published": "2023-10-09",
     "id": "EBpY36fuQNg"
    },
-   "rank": 58,
+   "rank": 57,
    "scanned_at": 1797237555
   },
   {
@@ -1603,7 +1576,7 @@
     "published": "2024-06-08",
     "id": "h4O-sQg8PHQ"
    },
-   "rank": 59,
+   "rank": 58,
    "scanned_at": 1797237545
   },
   {
@@ -1630,7 +1603,7 @@
     "published": "2018-05-24",
     "id": "CZyCDQ0BMxM"
    },
-   "rank": 60,
+   "rank": 59,
    "scanned_at": 1797237559
   },
   {
@@ -1659,7 +1632,7 @@
     "published": "2021-01-31",
     "id": "QZ4RpUcNCl8"
    },
-   "rank": 61
+   "rank": 60
   },
   {
    "id": "kaitlyn",
@@ -1686,7 +1659,7 @@
     "published": "2019-01-13",
     "id": "4ic7RNS4Dfo"
    },
-   "rank": 62
+   "rank": 61
   },
   {
    "name": "Bobby Lashley",
@@ -1711,7 +1684,7 @@
     "published": "2019-06-04",
     "id": "uBoKILQyT70"
    },
-   "rank": 63,
+   "rank": 62,
    "id": "bobby-lashley",
    "scanned_at": 1797323997
   },
@@ -1740,7 +1713,7 @@
     "published": "2020-05-23",
     "id": "FUtOaczGmUY"
    },
-   "rank": 64
+   "rank": 63
   },
   {
    "id": "charlotte-flair",
@@ -1766,7 +1739,7 @@
     "published": "2025-08-11",
     "id": "VNVVYPnz38U"
    },
-   "rank": 65,
+   "rank": 64,
    "scanned_at": 1797237566
   },
   {
@@ -1795,7 +1768,7 @@
     "published": "2009-10-03",
     "id": "D7rm9t5S4uE"
    },
-   "rank": 66
+   "rank": 65
   },
   {
    "id": "too-cool",
@@ -1823,7 +1796,7 @@
     "published": "2018-06-07",
     "id": "qqLgjJULT6c"
    },
-   "rank": 67
+   "rank": 66
   },
   {
    "id": "cody-rhodes",
@@ -1849,16 +1822,16 @@
     "published": "2025-06-08",
     "id": "81WWcV-5B6I"
    },
-   "rank": 68,
+   "rank": 67,
    "scanned_at": 1797237543
   },
   {
    "id": "hulk-hogan",
    "name": "Hulk Hogan",
    "status": "unscanned",
-   "scanned_at": 1796978355,
-   "top10_views": 375030510,
-   "median_views": 25909073,
+   "scanned_at": 1797496785,
+   "top10_views": 375179608,
+   "median_views": 25909984,
    "video_count": 10,
    "top_terms": [
     "brock",
@@ -1873,11 +1846,11 @@
    "best_video": {
     "title": "JOHN CENA SAVES OLD MAN HULK HOGAN FROM BROCK LESNAR \u2665\ufe0f\u2728\u2022\u2022\u2022#shorts",
     "channel": "ULTIMATE LESNAR ",
-    "views": 82972283,
+    "views": 82974313,
     "published": "2025-10-28",
     "id": "R0JpysZNrfs"
    },
-   "rank": 69
+   "rank": 68
   },
   {
    "id": "sheamus",
@@ -1903,7 +1876,7 @@
     "published": "2016-01-05",
     "id": "k35ZCvNW2Ag"
    },
-   "rank": 70,
+   "rank": 69,
    "scanned_at": 1797237569
   },
   {
@@ -1932,7 +1905,7 @@
     "published": "2018-06-14",
     "id": "4dn_h_zbVwA"
    },
-   "rank": 71
+   "rank": 70
   },
   {
    "id": "d-generation-x",
@@ -1960,7 +1933,7 @@
     "published": "2013-11-16",
     "id": "FtTqKeOfQek"
    },
-   "rank": 72
+   "rank": 71
   },
   {
    "id": "becky-lynch",
@@ -1986,8 +1959,35 @@
     "published": "2020-07-18",
     "id": "CiNP3-1Kk6I"
    },
-   "rank": 73,
+   "rank": 72,
    "scanned_at": 1797237598
+  },
+  {
+   "id": "chris-jericho",
+   "name": "Chris Jericho",
+   "status": "unscanned",
+   "scanned_at": 1797496824,
+   "top10_views": 360096958,
+   "median_views": 13682512,
+   "video_count": 10,
+   "top_terms": [
+    "raw",
+    "roman",
+    "reigns",
+    "jan",
+    "john",
+    "cena",
+    "bret",
+    "hart"
+   ],
+   "best_video": {
+    "title": "John Cena & Bret Hart vs. Edge & Chris Jericho - Lumberjack Match: Raw, August 9, 2010",
+    "channel": "WWE",
+    "views": 93941966,
+    "published": "2010-08-10",
+    "id": "Yb6AVIwfb1Q"
+   },
+   "rank": 73
   },
   {
    "id": "sasha-banks",
@@ -2315,29 +2315,29 @@
    "scanned_at": 1797237593
   },
   {
-   "id": "shawn-michaels",
-   "name": "Shawn Michaels",
+   "id": "stone-cold-steve-austin",
+   "name": "Stone Cold Steve Austin",
    "status": "unscanned",
-   "scanned_at": 1796978361,
-   "top10_views": 329212981,
-   "median_views": 14982363,
+   "scanned_at": 1797496783,
+   "top10_views": 327514618,
+   "median_views": 23526627,
    "video_count": 10,
    "top_terms": [
-    "team",
-    "survivor",
-    "series",
-    "triple",
-    "royal",
-    "rumble",
+    "raw",
     "undertaker",
-    "wrestlemania"
+    "jan",
+    "stunner",
+    "mcmahon",
+    "confronts",
+    "brock",
+    "lesnar"
    ],
    "best_video": {
-    "title": "FULL MATCH - 2008 Royal Rumble Match: Royal Rumble 2008",
+    "title": "\"Stone Cold\" Steve Austin confronts Brock Lesnar days before WrestleMania: SmackDown, March 11, 2004",
     "channel": "WWE",
-    "views": 129112538,
-    "published": "2020-01-11",
-    "id": "nm6uB6tJqXU"
+    "views": 91333824,
+    "published": "2012-03-26",
+    "id": "wHaGqxQJ5f4"
    },
    "rank": 86
   },
@@ -2369,33 +2369,6 @@
    "scanned_at": 1797237564
   },
   {
-   "id": "stone-cold-steve-austin",
-   "name": "Stone Cold Steve Austin",
-   "status": "unscanned",
-   "scanned_at": 1796978352,
-   "top10_views": 327371832,
-   "median_views": 23509807,
-   "video_count": 10,
-   "top_terms": [
-    "raw",
-    "undertaker",
-    "jan",
-    "stunner",
-    "mcmahon",
-    "confronts",
-    "brock",
-    "lesnar"
-   ],
-   "best_video": {
-    "title": "\"Stone Cold\" Steve Austin confronts Brock Lesnar days before WrestleMania: SmackDown, March 11, 2004",
-    "channel": "WWE",
-    "views": 91326397,
-    "published": "2012-03-26",
-    "id": "wHaGqxQJ5f4"
-   },
-   "rank": 88
-  },
-  {
    "id": "luke-harper",
    "name": "Luke Harper",
    "status": "unscanned",
@@ -2420,7 +2393,7 @@
     "published": "2018-11-06",
     "id": "gD7qJ3TW1jw"
    },
-   "rank": 89
+   "rank": 88
   },
   {
    "id": "rusev",
@@ -2446,35 +2419,8 @@
     "published": "2014-10-07",
     "id": "2ff6LxpfVAo"
    },
-   "rank": 90,
+   "rank": 89,
    "scanned_at": 1797237584
-  },
-  {
-   "id": "andre-the-giant",
-   "name": "Andre the Giant",
-   "status": "unscanned",
-   "scanned_at": 1796978383,
-   "top10_views": 304693401,
-   "median_views": 22013063,
-   "video_count": 10,
-   "top_terms": [
-    "wrestlemania",
-    "memorial",
-    "battle",
-    "royal",
-    "face",
-    "ele",
-    "dominio",
-    "rockstar"
-   ],
-   "best_video": {
-    "title": "Andre The Giant x Ele A El Dominio - Rockstar (Spanish Version)",
-    "channel": "Ele A El Dominio",
-    "views": 62467089,
-    "published": "2017-11-22",
-    "id": "zJvLbfXf7Ds"
-   },
-   "rank": 91
   },
   {
    "id": "sunny",
@@ -2501,7 +2447,7 @@
     "published": "2017-08-18",
     "id": "xPr14A_r30M"
    },
-   "rank": 92
+   "rank": 90
   },
   {
    "id": "natalya",
@@ -2527,8 +2473,35 @@
     "published": "2018-06-19",
     "id": "XfJuw5EfXAE"
    },
-   "rank": 93,
+   "rank": 91,
    "scanned_at": 1797237591
+  },
+  {
+   "id": "andre-the-giant",
+   "name": "Andre the Giant",
+   "status": "unscanned",
+   "scanned_at": 1797496814,
+   "top10_views": 292478190,
+   "median_views": 19922504,
+   "video_count": 10,
+   "top_terms": [
+    "wrestlemania",
+    "memorial",
+    "battle",
+    "royal",
+    "face",
+    "shorts",
+    "ele",
+    "dominio"
+   ],
+   "best_video": {
+    "title": "Andre The Giant x Ele A El Dominio - Rockstar (Spanish Version)",
+    "channel": "Ele A El Dominio",
+    "views": 62577113,
+    "published": "2017-11-22",
+    "id": "zJvLbfXf7Ds"
+   },
+   "rank": 92
   },
   {
    "id": "jey-uso",
@@ -2554,7 +2527,7 @@
     "published": "2021-01-31",
     "id": "QZ4RpUcNCl8"
    },
-   "rank": 94,
+   "rank": 93,
    "scanned_at": 1797237615
   },
   {
@@ -2581,7 +2554,7 @@
     "published": "2017-08-12",
     "id": "QELrxLxEnnc"
    },
-   "rank": 95,
+   "rank": 94,
    "scanned_at": 1797237588
   },
   {
@@ -2608,7 +2581,7 @@
     "published": "2013-08-05",
     "id": "vu42rF3NpsA"
    },
-   "rank": 96,
+   "rank": 95,
    "scanned_at": 1797237596
   },
   {
@@ -2636,7 +2609,7 @@
     "published": "2018-06-14",
     "id": "VbD_kBJc_gI"
    },
-   "rank": 97
+   "rank": 96
   },
   {
    "id": "carmella",
@@ -2663,7 +2636,7 @@
     "published": "2012-02-22",
     "id": "PDJLvF1dUek"
    },
-   "rank": 98
+   "rank": 97
   },
   {
    "id": "scott-steiner",
@@ -2690,7 +2663,7 @@
     "published": "2020-04-11",
     "id": "bgyUYhDdggU"
    },
-   "rank": 99
+   "rank": 98
   },
   {
    "id": "sami-zayn",
@@ -2716,7 +2689,7 @@
     "published": "2024-12-26",
     "id": "EOt1G2yc7XQ"
    },
-   "rank": 100,
+   "rank": 99,
    "scanned_at": 1797237574
   },
   {
@@ -2745,7 +2718,7 @@
     "published": "2025-03-26",
     "id": "MQc7rbagLKw"
    },
-   "rank": 101
+   "rank": 100
   },
   {
    "id": "brothers-of-destruction",
@@ -2773,7 +2746,7 @@
     "published": "2015-11-10",
     "id": "WLue0mcHFp8"
    },
-   "rank": 102
+   "rank": 101
   },
   {
    "id": "dudley-boyz",
@@ -2801,7 +2774,7 @@
     "published": "2016-02-19",
     "id": "qz9n2PvjbhY"
    },
-   "rank": 103
+   "rank": 102
   },
   {
    "id": "liv-morgan",
@@ -2827,7 +2800,7 @@
     "published": "2024-11-19",
     "id": "7Tt0cpllHCw"
    },
-   "rank": 104,
+   "rank": 103,
    "scanned_at": 1797237601
   },
   {
@@ -2855,7 +2828,7 @@
     "published": "2022-11-19",
     "id": "ixTkLjTBQyk"
    },
-   "rank": 105
+   "rank": 104
   },
   {
    "id": "cm-punk",
@@ -2881,7 +2854,7 @@
     "published": "2026-06-28",
     "id": "YtOfpiWa7ik"
    },
-   "rank": 106,
+   "rank": 105,
    "scanned_at": 1797237572
   },
   {
@@ -2909,7 +2882,7 @@
     "published": "2025-01-03",
     "id": "o_YV7lSEbO0"
    },
-   "rank": 107
+   "rank": 106
   },
   {
    "id": "paige",
@@ -2936,7 +2909,7 @@
     "published": "2017-04-03",
     "id": "BVeC9wXZLUc"
    },
-   "rank": 108
+   "rank": 107
   },
   {
    "id": "american-alpha",
@@ -2964,7 +2937,7 @@
     "published": "2013-11-28",
     "id": "WcqK9Ls7Eos"
    },
-   "rank": 109
+   "rank": 108
   },
   {
    "id": "kelly-kelly",
@@ -2991,7 +2964,7 @@
     "published": "2021-01-30",
     "id": "dMFuIB50H0Q"
    },
-   "rank": 110
+   "rank": 109
   },
   {
    "id": "asuka",
@@ -3017,7 +2990,7 @@
     "published": "2022-09-18",
     "id": "yy_FymuS7yY"
    },
-   "rank": 111,
+   "rank": 110,
    "scanned_at": 1797237603
   },
   {
@@ -3044,6 +3017,33 @@
     "views": 76042694,
     "published": "2015-08-21",
     "id": "AdfGzJb2e1g"
+   },
+   "rank": 111
+  },
+  {
+   "id": "shawn-michaels",
+   "name": "Shawn Michaels",
+   "status": "unscanned",
+   "scanned_at": 1797496792,
+   "top10_views": 225641370,
+   "median_views": 15621805,
+   "video_count": 10,
+   "top_terms": [
+    "team",
+    "survivor",
+    "series",
+    "triple",
+    "batista",
+    "raw",
+    "wrestlemania",
+    "hbk"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - Team HBK vs. Team JBL \u2013 5-on-5 Survivor Series Elimination Match: Survivor Series 2008",
+    "channel": "WWE",
+    "views": 52972486,
+    "published": "2020-10-30",
+    "id": "n_tJMtmwsTs"
    },
    "rank": 112
   },
@@ -3217,13 +3217,13 @@
    "id": "bret-hart",
    "name": "Bret Hart",
    "status": "unscanned",
-   "scanned_at": 1796978359,
-   "top10_views": 202852527,
-   "median_views": 4406456,
+   "scanned_at": 1797496790,
+   "top10_views": 202246220,
+   "median_views": 4416127,
    "video_count": 10,
    "top_terms": [
     "raw",
-    "wrestling",
+    "montreal",
     "john",
     "cena",
     "edge",
@@ -3234,7 +3234,7 @@
    "best_video": {
     "title": "John Cena & Bret Hart vs. Edge & Chris Jericho - Lumberjack Match: Raw, August 9, 2010",
     "channel": "WWE",
-    "views": 93940144,
+    "views": 93941966,
     "published": "2010-08-10",
     "id": "Yb6AVIwfb1Q"
    },
@@ -3244,24 +3244,24 @@
    "id": "nikkita-lyons",
    "name": "Nikkita Lyons",
    "status": "unscanned",
-   "scanned_at": 1796978342,
-   "top10_views": 201961548,
-   "median_views": 746979,
+   "scanned_at": 1797496774,
+   "top10_views": 201440893,
+   "median_views": 595794,
    "video_count": 10,
    "top_terms": [
     "nikita",
+    "nxt",
     "tna",
     "elton",
     "john",
-    "truth",
-    "about",
     "kayla",
-    "inlay"
+    "inlay",
+    "feb"
    ],
    "best_video": {
     "title": "Elton John - Nikita",
     "channel": "EltonJohnVEVO",
-    "views": 194963472,
+    "views": 195364478,
     "published": "2016-11-25",
     "id": "Tg-Q-Acv4qs"
    },
@@ -3378,33 +3378,6 @@
    "rank": 124
   },
   {
-   "id": "reina-volcan",
-   "name": "Reina Volcan",
-   "status": "unscanned",
-   "scanned_at": 1796978347,
-   "top10_views": 193709287,
-   "median_views": 3165677,
-   "video_count": 10,
-   "top_terms": [
-    "volc",
-    "del",
-    "polocorp",
-    "erupci",
-    "jos",
-    "dinosaurios",
-    "nxt",
-    "tarea"
-   ],
-   "best_video": {
-    "title": "LA TAREA DEL VOLCAN",
-    "channel": "Alfredo Larin",
-    "views": 114117015,
-    "published": "2023-06-23",
-    "id": "Z5acXs38F2E"
-   },
-   "rank": 125
-  },
-  {
    "id": "jeff-hardy",
    "name": "Jeff Hardy",
    "status": "unscanned",
@@ -3429,7 +3402,7 @@
     "published": "2017-04-03",
     "id": "BVeC9wXZLUc"
    },
-   "rank": 126
+   "rank": 125
   },
   {
    "id": "faarooq",
@@ -3456,7 +3429,7 @@
     "published": "2014-01-02",
     "id": "ycouT7JuZhs"
    },
-   "rank": 127
+   "rank": 126
   },
   {
    "id": "bayley",
@@ -3482,7 +3455,7 @@
     "published": "2021-01-21",
     "id": "8q5afAjlStE"
    },
-   "rank": 128,
+   "rank": 127,
    "scanned_at": 1797237613
   },
   {
@@ -3509,7 +3482,7 @@
     "published": "2024-04-08",
     "id": "eb-FsWrxMho"
    },
-   "rank": 129,
+   "rank": 128,
    "scanned_at": 1797237581
   },
   {
@@ -3538,7 +3511,7 @@
     "published": "2017-04-03",
     "id": "BVeC9wXZLUc"
    },
-   "rank": 130
+   "rank": 129
   },
   {
    "id": "scotty-2-hotty",
@@ -3565,7 +3538,7 @@
     "published": "2017-08-25",
     "id": "WlD-grhWz0Y"
    },
-   "rank": 131
+   "rank": 130
   },
   {
    "id": "fatal-attraction",
@@ -3593,7 +3566,7 @@
     "published": "2020-01-23",
     "id": "VRGp2G2mrlw"
    },
-   "rank": 132
+   "rank": 131
   },
   {
    "id": "gunther",
@@ -3619,7 +3592,7 @@
     "published": "2025-07-14",
     "id": "rUp5Slv3268"
    },
-   "rank": 133,
+   "rank": 132,
    "scanned_at": 1797237608
   },
   {
@@ -3648,7 +3621,7 @@
     "published": "2017-04-03",
     "id": "BVeC9wXZLUc"
    },
-   "rank": 134
+   "rank": 133
   },
   {
    "id": "b-fab",
@@ -3675,7 +3648,7 @@
     "published": "2025-06-20",
     "id": "LypslWGSvSI"
    },
-   "rank": 135
+   "rank": 134
   },
   {
    "id": "jake-roberts",
@@ -3702,7 +3675,7 @@
     "published": "2020-04-11",
     "id": "bgyUYhDdggU"
    },
-   "rank": 136
+   "rank": 135
   },
   {
    "id": "tiffany-stratton",
@@ -3728,7 +3701,7 @@
     "published": "2023-09-26",
     "id": "2SsT5_zpVqc"
    },
-   "rank": 137,
+   "rank": 136,
    "scanned_at": 1797237610
   },
   {
@@ -3756,7 +3729,7 @@
     "published": "2024-06-13",
     "id": "fiOa4G784dY"
    },
-   "rank": 138
+   "rank": 137
   },
   {
    "id": "shayna-baszler",
@@ -3783,7 +3756,7 @@
     "published": "2021-01-30",
     "id": "dMFuIB50H0Q"
    },
-   "rank": 139
+   "rank": 138
   },
   {
    "id": "iyo-sky",
@@ -3809,7 +3782,7 @@
     "published": "2026-10-11",
     "id": "avW6mHxyd8Q"
    },
-   "rank": 140,
+   "rank": 139,
    "scanned_at": 1797237629
   },
   {
@@ -3838,7 +3811,7 @@
     "published": "2020-10-29",
     "id": "2mEfOcn1nEc"
    },
-   "rank": 141
+   "rank": 140
   },
   {
    "id": "alicia-fox",
@@ -3865,34 +3838,7 @@
     "published": "2018-08-07",
     "id": "r03kcfypaeQ"
    },
-   "rank": 142
-  },
-  {
-   "id": "randy-savage",
-   "name": "Randy Savage",
-   "status": "unscanned",
-   "scanned_at": 1796978378,
-   "top10_views": 139000048,
-   "median_views": 10792958,
-   "video_count": 10,
-   "top_terms": [
-    "man",
-    "macho",
-    "team",
-    "spider",
-    "dnd",
-    "jake",
-    "paul",
-    "jitt"
-   ],
-   "best_video": {
-    "title": "Jake Paul - Randy Savage (FT. Team 10 + Jitt & Quan) Prod. By MORTEN",
-    "channel": "Jake Paul",
-    "views": 47372389,
-    "published": "2018-05-24",
-    "id": "jE2VvGZktJo"
-   },
-   "rank": 143
+   "rank": 141
   },
   {
    "id": "finn-balor",
@@ -3918,7 +3864,7 @@
     "published": "2020-07-05",
     "id": "B13XLQIAIyw"
    },
-   "rank": 144,
+   "rank": 142,
    "scanned_at": 1797237617
   },
   {
@@ -3946,7 +3892,34 @@
     "published": "2022-01-22",
     "id": "XpUUH5um89c"
    },
-   "rank": 145
+   "rank": 143
+  },
+  {
+   "id": "reina-volcan",
+   "name": "Reina Volcan",
+   "status": "unscanned",
+   "scanned_at": 1797496778,
+   "top10_views": 135405804,
+   "median_views": 409818,
+   "video_count": 10,
+   "top_terms": [
+    "wwenxt",
+    "volc",
+    "historia",
+    "nxt",
+    "battle",
+    "royal",
+    "picks",
+    "win"
+   ],
+   "best_video": {
+    "title": "LA TAREA DEL VOLCAN",
+    "channel": "Alfredo Larin",
+    "views": 115614028,
+    "published": "2023-06-23",
+    "id": "Z5acXs38F2E"
+   },
+   "rank": 144
   },
   {
    "id": "trish-stratus",
@@ -3972,7 +3945,7 @@
     "published": "2016-12-31",
     "id": "LKT55UCqLyE"
    },
-   "rank": 146,
+   "rank": 145,
    "scanned_at": 1797237620
   },
   {
@@ -4000,7 +3973,7 @@
     "published": "2025-04-16",
     "id": "V5Xm16MAnv8"
    },
-   "rank": 147
+   "rank": 146
   },
   {
    "id": "bradshaw",
@@ -4027,34 +4000,7 @@
     "published": "2023-11-02",
     "id": "ab8LVzLuSOM"
    },
-   "rank": 148
-  },
-  {
-   "id": "ultimate-warrior",
-   "name": "Ultimate Warrior",
-   "status": "unscanned",
-   "scanned_at": 1796978376,
-   "top10_views": 131265166,
-   "median_views": 9332137,
-   "video_count": 10,
-   "top_terms": [
-    "raw",
-    "april",
-    "hulk",
-    "hogan",
-    "champion",
-    "shorts",
-    "royal",
-    "rumble"
-   ],
-   "best_video": {
-    "title": "BEST NINJA WARRIOR RACE EVER? \ud83d\ude31",
-    "channel": "Bob Reese",
-    "views": 34468274,
-    "published": "2026-08-11",
-    "id": "5pNmzoDx-Pw"
-   },
-   "rank": 149
+   "rank": 147
   },
   {
    "id": "mandy-rose",
@@ -4080,6 +4026,60 @@
     "views": 20841913,
     "published": "2020-08-08",
     "id": "pp-LWSL9ON4"
+   },
+   "rank": 148
+  },
+  {
+   "id": "randy-savage",
+   "name": "Randy Savage",
+   "status": "unscanned",
+   "scanned_at": 1797496810,
+   "top10_views": 129730065,
+   "median_views": 9563070,
+   "video_count": 10,
+   "top_terms": [
+    "man",
+    "macho",
+    "team",
+    "spider",
+    "dnd",
+    "join",
+    "hulk",
+    "hogan"
+   ],
+   "best_video": {
+    "title": "Jake Paul - Randy Savage (FT. Team 10 + Jitt & Quan) Prod. By MORTEN",
+    "channel": "Jake Paul",
+    "views": 47374871,
+    "published": "2018-05-24",
+    "id": "jE2VvGZktJo"
+   },
+   "rank": 149
+  },
+  {
+   "id": "mick-foley",
+   "name": "Mick Foley",
+   "status": "unscanned",
+   "scanned_at": 1797496819,
+   "top10_views": 129390870,
+   "median_views": 8775078,
+   "video_count": 10,
+   "top_terms": [
+    "undertaker",
+    "raw",
+    "mankind",
+    "hell",
+    "cell",
+    "rock",
+    "king",
+    "ring"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - Undertaker & Big Show vs. Rock & Mankind - Buried Alive Match: SmackDown, Sept. 9, 1999",
+    "channel": "WWE",
+    "views": 39023524,
+    "published": "2013-09-27",
+    "id": "UUBu9Dl-x1A"
    },
    "rank": 150
   },
@@ -4165,33 +4165,6 @@
    "scanned_at": 1797237624
   },
   {
-   "id": "mick-foley",
-   "name": "Mick Foley",
-   "status": "unscanned",
-   "scanned_at": 1796978387,
-   "top10_views": 122748074,
-   "median_views": 8774425,
-   "video_count": 10,
-   "top_terms": [
-    "raw",
-    "undertaker",
-    "hell",
-    "cell",
-    "mankind",
-    "king",
-    "ring",
-    "wrestlemania"
-   ],
-   "best_video": {
-    "title": "Real Doctor Reacts To Painful WWE Injuries",
-    "channel": "Doctor Mike",
-    "views": 32454818,
-    "published": "2023-04-30",
-    "id": "syBrhLAgM64"
-   },
-   "rank": 154
-  },
-  {
    "id": "the-bloodline",
    "name": "The Bloodline",
    "status": "unscanned",
@@ -4217,7 +4190,7 @@
     "published": "2025-04-23",
     "id": "yma7lNibtVk"
    },
-   "rank": 155
+   "rank": 154
   },
   {
    "id": "oba-femi",
@@ -4243,7 +4216,7 @@
     "published": "2026-04-18",
     "id": "s89kGvP42Ro"
    },
-   "rank": 156,
+   "rank": 155,
    "scanned_at": 1797237634
   },
   {
@@ -4272,7 +4245,7 @@
     "published": "2017-01-12",
     "id": "stOuHQ1jQEE"
    },
-   "rank": 157
+   "rank": 156
   },
   {
    "id": "steiner-brothers",
@@ -4300,7 +4273,7 @@
     "published": "2025-05-15",
     "id": "I6Q29u3ih8A"
    },
-   "rank": 158
+   "rank": 157
   },
   {
    "id": "eve-torres",
@@ -4327,7 +4300,7 @@
     "published": "2012-02-14",
     "id": "sOg7P3QM3nI"
    },
-   "rank": 159
+   "rank": 158
   },
   {
    "id": "chyna",
@@ -4354,7 +4327,7 @@
     "published": "2024-11-21",
     "id": "ZbecKRGwOq0"
    },
-   "rank": 160
+   "rank": 159
   },
   {
    "id": "xavier-woods",
@@ -4381,7 +4354,7 @@
     "published": "2020-10-19",
     "id": "07tYGxTgyUI"
    },
-   "rank": 161
+   "rank": 160
   },
   {
    "id": "austin-theory",
@@ -4408,7 +4381,7 @@
     "published": "2023-09-17",
     "id": "eupKErZuHkI"
    },
-   "rank": 162
+   "rank": 161
   },
   {
    "id": "zelina-vega",
@@ -4434,8 +4407,35 @@
     "published": "2025-02-09",
     "id": "gUSh654cQYc"
    },
-   "rank": 163,
+   "rank": 162,
    "scanned_at": 1797323933
+  },
+  {
+   "id": "ultimate-warrior",
+   "name": "Ultimate Warrior",
+   "status": "unscanned",
+   "scanned_at": 1797496807,
+   "top10_views": 103462479,
+   "median_views": 8486886,
+   "video_count": 10,
+   "top_terms": [
+    "raw",
+    "april",
+    "hulk",
+    "hogan",
+    "champion",
+    "video",
+    "time",
+    "royal"
+   ],
+   "best_video": {
+    "title": "A tribute to the memory of The Ultimate Warrior: Raw, April 14, 2014",
+    "channel": "WWE",
+    "views": 25084165,
+    "published": "2014-04-15",
+    "id": "WCpQXqEI7EE"
+   },
+   "rank": 163
   },
   {
    "id": "ken-shamrock",
@@ -4547,33 +4547,6 @@
    "rank": 167
   },
   {
-   "id": "kendal-grey",
-   "name": "Kendal Grey",
-   "status": "unscanned",
-   "scanned_at": 1796978333,
-   "top10_views": 91899032,
-   "median_views": 7294636,
-   "video_count": 10,
-   "top_terms": [
-    "hunted",
-    "hunting",
-    "down",
-    "coyotes",
-    "killed",
-    "dog",
-    "trapped",
-    "hogzilla"
-   ],
-   "best_video": {
-    "title": "Hunting Down the Coyotes that Killed My Dog",
-    "channel": "Kendall Gray",
-    "views": 23480949,
-    "published": "2023-08-27",
-    "id": "AkIKfNDhOQw"
-   },
-   "rank": 168
-  },
-  {
    "id": "dragon-lee",
    "name": "Dragon Lee",
    "status": "active",
@@ -4597,7 +4570,7 @@
     "published": "2026-06-29",
     "id": "J50NikDmoW0"
    },
-   "rank": 169,
+   "rank": 168,
    "scanned_at": 1797237632
   },
   {
@@ -4626,7 +4599,7 @@
     "published": "2008-09-24",
     "id": "Juqm94sUV_E"
    },
-   "rank": 170
+   "rank": 169
   },
   {
    "id": "road-warriors",
@@ -4654,7 +4627,7 @@
     "published": "2012-12-17",
     "id": "LU-ynRoqDEs"
    },
-   "rank": 171
+   "rank": 170
   },
   {
    "id": "bronson-reed",
@@ -4680,8 +4653,35 @@
     "published": "2025-09-18",
     "id": "Jqv4CquIaM8"
    },
-   "rank": 172,
+   "rank": 171,
    "scanned_at": 1797237637
+  },
+  {
+   "id": "kendal-grey",
+   "name": "Kendal Grey",
+   "status": "unscanned",
+   "scanned_at": 1797496764,
+   "top10_views": 80534581,
+   "median_views": 6327147,
+   "video_count": 10,
+   "top_terms": [
+    "hunted",
+    "hunting",
+    "down",
+    "deer",
+    "rifle",
+    "coyotes",
+    "killed",
+    "dog"
+   ],
+   "best_video": {
+    "title": "Hunting Down the Coyotes that Killed My Dog",
+    "channel": "Kendall Gray",
+    "views": 23494262,
+    "published": "2023-08-27",
+    "id": "AkIKfNDhOQw"
+   },
+   "rank": 172
   },
   {
    "id": "penta",
@@ -4768,9 +4768,9 @@
    "id": "diesel",
    "name": "Diesel",
    "status": "unscanned",
-   "scanned_at": 1796978404,
-   "top10_views": 77929212,
-   "median_views": 5982851,
+   "scanned_at": 1797496836,
+   "top10_views": 77998907,
+   "median_views": 5983923,
    "video_count": 10,
    "top_terms": [
     "kevin",
@@ -4785,7 +4785,7 @@
    "best_video": {
     "title": "El actor pens\u00f3 que el cuchillo era falso #ThePunisher #KevinNash #Katana",
     "channel": "Katana Afilada",
-    "views": 16700167,
+    "views": 16701230,
     "published": "2026-05-28",
     "id": "PCRFPOBFgTc"
    },
@@ -4846,6 +4846,33 @@
    "scanned_at": 1797323928
   },
   {
+   "id": "dusty-rhodes",
+   "name": "Dusty Rhodes",
+   "status": "unscanned",
+   "scanned_at": 1797496817,
+   "top10_views": 76794897,
+   "median_views": 6006108,
+   "video_count": 10,
+   "top_terms": [
+    "wrestlemania",
+    "hall",
+    "famer",
+    "hear",
+    "cody",
+    "get",
+    "back",
+    "raw"
+   ],
+   "best_video": {
+    "title": "Who ordered a Bionic Elbow?",
+    "channel": "WWE Vault",
+    "views": 12011268,
+    "published": "2026-08-26",
+    "id": "r4xYPvJqQE4"
+   },
+   "rank": 179
+  },
+  {
    "id": "dana-brooke",
    "name": "Dana Brooke",
    "status": "unscanned",
@@ -4869,33 +4896,6 @@
     "views": 30394018,
     "published": "2018-03-20",
     "id": "9MdmHb5r4NM"
-   },
-   "rank": 179
-  },
-  {
-   "id": "razor-ramon",
-   "name": "Razor Ramon",
-   "status": "unscanned",
-   "scanned_at": 1796978402,
-   "top10_views": 73928529,
-   "median_views": 4811869,
-   "video_count": 10,
-   "top_terms": [
-    "wrestlemania",
-    "best",
-    "stunner",
-    "scott",
-    "hall",
-    "arcade",
-    "reactions",
-    "top"
-   ],
-   "best_video": {
-    "title": "\u30ec\u30a4\u30b6\u30fc\u30e9\u30e2\u30f3HG\u6025\u6240\u30b7\u30ea\u30fc\u30ba #\u9762\u767d\u3044 #hg #\u7206\u7b11 #\u5263\u9053 #\u82b8\u4eba \u3010\u697d\u66f2\u63d0\u4f9b:\u7b95\u8f2a\u30ec\u30b3\u30fc\u30ba\u3011",
-    "channel": "\u516c\u5171\u304a\u3082\u3057\u308d\u30b8\u30e3\u30d1\u30f3(\u975e\u516c\u5f0f)",
-    "views": 24985196,
-    "published": "2026-04-02",
-    "id": "coSpc8pEE2g"
    },
    "rank": 180
   },
@@ -4927,29 +4927,29 @@
    "rank": 181
   },
   {
-   "id": "dusty-rhodes",
-   "name": "Dusty Rhodes",
+   "id": "razor-ramon",
+   "name": "Razor Ramon",
    "status": "unscanned",
-   "scanned_at": 1796978385,
-   "top10_views": 69994421,
-   "median_views": 5596321,
+   "scanned_at": 1797496834,
+   "top10_views": 73456795,
+   "median_views": 4812508,
    "video_count": 10,
    "top_terms": [
-    "cody",
+    "wrestlemania",
     "hall",
-    "famer",
-    "american",
-    "dustin",
-    "brother",
-    "divas",
-    "network"
+    "march",
+    "scott",
+    "arcade",
+    "raw",
+    "best",
+    "stunner"
    ],
    "best_video": {
-    "title": "Who ordered a Bionic Elbow?",
-    "channel": "WWE Vault",
-    "views": 11958152,
-    "published": "2026-08-26",
-    "id": "r4xYPvJqQE4"
+    "title": "\u30ec\u30a4\u30b6\u30fc\u30e9\u30e2\u30f3HG\u6025\u6240\u30b7\u30ea\u30fc\u30ba #\u9762\u767d\u3044 #hg #\u7206\u7b11 #\u5263\u9053 #\u82b8\u4eba \u3010\u697d\u66f2\u63d0\u4f9b:\u7b95\u8f2a\u30ec\u30b3\u30fc\u30ba\u3011",
+    "channel": "\u516c\u5171\u304a\u3082\u3057\u308d\u30b8\u30e3\u30d1\u30f3(\u975e\u516c\u5f0f)",
+    "views": 25055531,
+    "published": "2026-04-02",
+    "id": "coSpc8pEE2g"
    },
    "rank": 182
   },
@@ -4984,24 +4984,24 @@
    "id": "yokozuna",
    "name": "Yokozuna",
    "status": "unscanned",
-   "scanned_at": 1796978399,
-   "top10_views": 59241581,
-   "median_views": 6053614,
+   "scanned_at": 1797496831,
+   "top10_views": 61769406,
+   "median_views": 6106871,
    "video_count": 10,
    "top_terms": [
     "undertaker",
     "his",
-    "hakuho",
     "sumo",
     "survivor",
     "series",
     "hall",
-    "fame"
+    "fame",
+    "defeats"
    ],
    "best_video": {
     "title": "Undertaker Tells a Funny Yokozuna Receipt Story",
     "channel": "HeelFaceClips",
-    "views": 10216275,
+    "views": 10369250,
     "published": "2026-09-27",
     "id": "BJHoqIx0NDg"
    },
@@ -5335,33 +5335,6 @@
    "rank": 196
   },
   {
-   "id": "cutler-james",
-   "name": "Cutler James",
-   "status": "unscanned",
-   "scanned_at": 1796892017,
-   "top10_views": 45478220,
-   "median_views": 3420122,
-   "video_count": 10,
-   "top_terms": [
-    "jay",
-    "training",
-    "olympia",
-    "motivation",
-    "day",
-    "jeremy",
-    "zucker",
-    "chelsea"
-   ],
-   "best_video": {
-    "title": "Jeremy Zucker, Chelsea Cutler - you were good to me (Official Video)",
-    "channel": "JeremyZuckerVEVO",
-    "views": 20988020,
-    "published": "2019-04-19",
-    "id": "06k5XN78OP0"
-   },
-   "rank": 197
-  },
-  {
    "id": "stacy-keibler",
    "name": "Stacy Keibler",
    "status": "unscanned",
@@ -5385,6 +5358,33 @@
     "views": 14001728,
     "published": "2026-01-17",
     "id": "S672iD6lVA8"
+   },
+   "rank": 197
+  },
+  {
+   "id": "cutler-james",
+   "name": "Cutler James",
+   "status": "unscanned",
+   "scanned_at": 1797496721,
+   "top10_views": 44960551,
+   "median_views": 2217259,
+   "video_count": 10,
+   "top_terms": [
+    "jay",
+    "olympia",
+    "training",
+    "ronnie",
+    "coleman",
+    "day",
+    "jeremy",
+    "zucker"
+   ],
+   "best_video": {
+    "title": "Jeremy Zucker, Chelsea Cutler - you were good to me (Official Video)",
+    "channel": "JeremyZuckerVEVO",
+    "views": 21003087,
+    "published": "2019-04-19",
+    "id": "06k5XN78OP0"
    },
    "rank": 198
   },
@@ -5692,9 +5692,9 @@
    "id": "roddy-piper",
    "name": "Roddy Piper",
    "status": "unscanned",
-   "scanned_at": 1796978381,
-   "top10_views": 37562511,
-   "median_views": 1926788,
+   "scanned_at": 1797496812,
+   "top10_views": 37578378,
+   "median_views": 1928801,
    "video_count": 10,
    "top_terms": [
     "rowdy",
@@ -5709,7 +5709,7 @@
    "best_video": {
     "title": "The entire WWE roster honors WWE Hall of Famer \"Rowdy\" Roddy Piper: Raw, Aug. 3, 2015",
     "channel": "WWE",
-    "views": 8933655,
+    "views": 8936999,
     "published": "2015-08-04",
     "id": "VBMTYUjuuMg"
    },
@@ -5825,6 +5825,33 @@
    "rank": 214
   },
   {
+   "id": "terry-funk",
+   "name": "Terry Funk",
+   "status": "unscanned",
+   "scanned_at": 1797496822,
+   "top10_views": 36560291,
+   "median_views": 1579392,
+   "video_count": 10,
+   "top_terms": [
+    "royal",
+    "rumble",
+    "hall",
+    "undertaker",
+    "mankind",
+    "hell",
+    "cell",
+    "king"
+   ],
+   "best_video": {
+    "title": "FULL MATCH - Royal Rumble Match: Royal Rumble 1997",
+    "channel": "WWE",
+    "views": 14836793,
+    "published": "2021-03-16",
+    "id": "Y_07DiaIq7Q"
+   },
+   "rank": 215
+  },
+  {
    "id": "montez-ford",
    "name": "Montez Ford",
    "status": "unscanned",
@@ -5849,7 +5876,7 @@
     "published": "2026-05-24",
     "id": "AS840hdgzsI"
    },
-   "rank": 215
+   "rank": 216
   },
   {
    "id": "new-age-outlaws",
@@ -5877,7 +5904,7 @@
     "published": "2012-07-24",
     "id": "o7HZZJov0uc"
    },
-   "rank": 216
+   "rank": 217
   },
   {
    "id": "lola-vice",
@@ -5904,7 +5931,7 @@
     "published": "2025-07-14",
     "id": "Ew6eVQz7PPo"
    },
-   "rank": 217
+   "rank": 218
   },
   {
    "id": "michin",
@@ -5931,7 +5958,7 @@
     "published": "2024-08-17",
     "id": "MLFcYZHU7lk"
    },
-   "rank": 218
+   "rank": 219
   },
   {
    "id": "bam-bam-bigelow",
@@ -5958,7 +5985,7 @@
     "published": "2023-03-04",
     "id": "Zx8ChsF8Hf4"
    },
-   "rank": 219
+   "rank": 220
   },
   {
    "id": "santos-escobar",
@@ -5984,7 +6011,7 @@
     "published": "2024-03-02",
     "id": "uURlGJZGHww"
    },
-   "rank": 220,
+   "rank": 221,
    "scanned_at": 1797323956
   },
   {
@@ -6012,7 +6039,34 @@
     "published": "2025-09-09",
     "id": "ajZ5s2MfNvs"
    },
-   "rank": 221
+   "rank": 222
+  },
+  {
+   "id": "thea-hail",
+   "name": "Thea Hail",
+   "status": "unscanned",
+   "scanned_at": 1797496755,
+   "top10_views": 32812085,
+   "median_views": 899326,
+   "video_count": 10,
+   "top_terms": [
+    "nxt",
+    "her",
+    "head",
+    "she",
+    "wwenxt",
+    "women",
+    "american",
+    "title"
+   ],
+   "best_video": {
+    "title": "She Shaved Her Head in Front of Thousands \ud83d\udc94",
+    "channel": "Improve Mindset",
+    "views": 18939834,
+    "published": "2026-11-27",
+    "id": "QgVrU2FEdXk"
+   },
+   "rank": 223
   },
   {
    "id": "owen-hart",
@@ -6039,7 +6093,7 @@
     "published": "2025-09-26",
     "id": "jDAEu78KWYE"
    },
-   "rank": 222
+   "rank": 224
   },
   {
    "id": "kit-wilson",
@@ -6066,7 +6120,7 @@
     "published": "2022-08-17",
     "id": "OWrl8cKnTGA"
    },
-   "rank": 223
+   "rank": 225
   },
   {
    "id": "grayson-waller",
@@ -6093,7 +6147,7 @@
     "published": "2023-10-19",
     "id": "kyXP3rM1JnM"
    },
-   "rank": 224
+   "rank": 226
   },
   {
    "id": "hart-foundation",
@@ -6121,7 +6175,7 @@
     "published": "2025-09-26",
     "id": "jDAEu78KWYE"
    },
-   "rank": 225
+   "rank": 227
   },
   {
    "id": "maxxine-dupri",
@@ -6147,35 +6201,8 @@
     "published": "2026-09-07",
     "id": "8nEgapfbWC0"
    },
-   "rank": 226,
+   "rank": 228,
    "scanned_at": 1797323963
-  },
-  {
-   "id": "thea-hail",
-   "name": "Thea Hail",
-   "status": "unscanned",
-   "scanned_at": 1796978326,
-   "top10_views": 30111218,
-   "median_views": 899072,
-   "video_count": 10,
-   "top_terms": [
-    "nxt",
-    "her",
-    "head",
-    "she",
-    "wwenxt",
-    "women",
-    "american",
-    "title"
-   ],
-   "best_video": {
-    "title": "She Shaved Her Head in Front of Thousands \ud83d\udc94",
-    "channel": "Improve Mindset",
-    "views": 16304947,
-    "published": "2026-11-27",
-    "id": "QgVrU2FEdXk"
-   },
-   "rank": 227
   },
   {
    "id": "street-profits",
@@ -6203,15 +6230,15 @@
     "published": "2020-03-17",
     "id": "Z4xSRHSn6cA"
    },
-   "rank": 228
+   "rank": 229
   },
   {
    "id": "shiloh-hill",
    "name": "Shiloh Hill",
    "status": "unscanned",
-   "scanned_at": 1796892036,
-   "top10_views": 26105773,
-   "median_views": 1574993,
+   "scanned_at": 1797496740,
+   "top10_views": 26143894,
+   "median_views": 1591479,
    "video_count": 10,
    "top_terms": [
     "dark",
@@ -6226,11 +6253,11 @@
    "best_video": {
     "title": "i put AI in a security camera",
     "channel": "Shiloh Hill WWE",
-    "views": 14023286,
+    "views": 14030665,
     "published": "2026-01-08",
     "id": "jPIUERiXbuU"
    },
-   "rank": 229
+   "rank": 230
   },
   {
    "id": "wyatt-sicks",
@@ -6258,7 +6285,7 @@
     "published": "2022-12-16",
     "id": "l89VxkNRGEw"
    },
-   "rank": 230
+   "rank": 231
   },
   {
    "id": "pete-dunne",
@@ -6285,7 +6312,7 @@
     "published": "2018-11-22",
     "id": "NVbQDdVvPUE"
    },
-   "rank": 231
+   "rank": 232
   },
   {
    "id": "carmelo-hayes",
@@ -6311,7 +6338,7 @@
     "published": "2024-05-24",
     "id": "DODfEafVza4"
    },
-   "rank": 232,
+   "rank": 233,
    "scanned_at": 1797323959
   },
   {
@@ -6340,7 +6367,7 @@
     "published": "2024-11-23",
     "id": "asc9xFbbOSo"
    },
-   "rank": 233
+   "rank": 234
   },
   {
    "id": "tony-dangelo",
@@ -6367,7 +6394,7 @@
     "published": "2019-01-04",
     "id": "L0AykH20X3Q"
    },
-   "rank": 234
+   "rank": 235
   },
   {
    "id": "angel",
@@ -6394,15 +6421,15 @@
     "published": "2022-12-28",
     "id": "A91GuqdAVD0"
    },
-   "rank": 235
+   "rank": 236
   },
   {
    "id": "zilla-fatu",
    "name": "Zilla Fatu",
    "status": "unscanned",
-   "scanned_at": 1796892013,
-   "top10_views": 23836357,
-   "median_views": 1993993,
+   "scanned_at": 1797496716,
+   "top10_views": 23932943,
+   "median_views": 1997130,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -6417,11 +6444,11 @@
    "best_video": {
     "title": "Zilla and Jacob Fatu GCW entrances! #wrestlingnews #wwe #wrestling #gcw #shortsfeed #romanreigns",
     "channel": "RyanTD",
-    "views": 5894046,
+    "views": 5909436,
     "published": "2024-02-14",
     "id": "TdX5hrL-T_I"
    },
-   "rank": 236
+   "rank": 237
   },
   {
    "name": "Brawling Brutes",
@@ -6447,7 +6474,7 @@
     "published": "2025-11-26",
     "id": "R4gSRrBJ38E"
    },
-   "rank": 237,
+   "rank": 238,
    "id": "brawling-brutes",
    "scanned_at": 1797323994
   },
@@ -6475,7 +6502,7 @@
     "published": "2025-12-10",
     "id": "QB6q50VKPvs"
    },
-   "rank": 238,
+   "rank": 239,
    "scanned_at": 1797323970
   },
   {
@@ -6502,7 +6529,7 @@
     "published": "2025-12-13",
     "id": "TMOaSqIMV5c"
    },
-   "rank": 239,
+   "rank": 240,
    "scanned_at": 1797323961
   },
   {
@@ -6530,33 +6557,6 @@
     "views": 3478728,
     "published": "2025-07-03",
     "id": "KypHNiEFL54"
-   },
-   "rank": 240
-  },
-  {
-   "id": "terry-funk",
-   "name": "Terry Funk",
-   "status": "unscanned",
-   "scanned_at": 1796978390,
-   "top10_views": 22165927,
-   "median_views": 793250,
-   "video_count": 10,
-   "top_terms": [
-    "hall",
-    "undertaker",
-    "mankind",
-    "hell",
-    "cell",
-    "king",
-    "ring",
-    "honors"
-   ],
-   "best_video": {
-    "title": "FULL MATCH: The Undertaker vs. Mankind | Hell in a Cell Match: King of the Ring 1998",
-    "channel": "WWE Vault",
-    "views": 6142421,
-    "published": "2024-06-28",
-    "id": "89BPNcsL7QI"
    },
    "rank": 241
   },
@@ -7108,9 +7108,9 @@
    "id": "ricky-smokes",
    "name": "Ricky Smokes",
    "status": "unscanned",
-   "scanned_at": 1796892042,
-   "top10_views": 15016920,
-   "median_views": 146080,
+   "scanned_at": 1797496747,
+   "top10_views": 15022806,
+   "median_views": 146097,
    "video_count": 10,
    "top_terms": [
     "wrestling",
@@ -7125,7 +7125,7 @@
    "best_video": {
     "title": "B3cca with the crazy reversal on the smoke show Ricky Smokes chaotic wrestling",
     "channel": "The VSW",
-    "views": 11370703,
+    "views": 11370714,
     "published": "2021-05-21",
     "id": "4fnHNhzx8yQ"
    },
@@ -7786,24 +7786,24 @@
    "id": "arianna-grace",
    "name": "Arianna Grace",
    "status": "unscanned",
-   "scanned_at": 1796978335,
-   "top10_views": 6549707,
-   "median_views": 359073,
+   "scanned_at": 1797496766,
+   "top10_views": 6535425,
+   "median_views": 359811,
    "video_count": 10,
    "top_terms": [
-    "wwenxt",
     "tna",
+    "impact",
+    "may",
     "santino",
     "marella",
+    "wwenxt",
     "did",
-    "father",
-    "daughter",
-    "impact"
+    "father"
    ],
    "best_video": {
     "title": "Even Arianna Grace got in on the action \ud83d\udd90\ufe0f\ud83d\udca5 #WWENXT",
     "channel": "WWE",
-    "views": 2407198,
+    "views": 2458932,
     "published": "2026-09-09",
     "id": "HT4fmbK6_k8"
    },
@@ -7867,9 +7867,9 @@
    "id": "wren-sinclair",
    "name": "Wren Sinclair",
    "status": "unscanned",
-   "scanned_at": 1796978328,
-   "top10_views": 5736866,
-   "median_views": 423778,
+   "scanned_at": 1797496758,
+   "top10_views": 5905871,
+   "median_views": 424244,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -7884,7 +7884,7 @@
    "best_video": {
     "title": "Stephanie Vaquer dominates in her NXT debut: NXT highlights, Oct. 15, 2024",
     "channel": "WWE",
-    "views": 1427489,
+    "views": 1434249,
     "published": "2024-10-16",
     "id": "18kiNIHfpWg"
    },
@@ -7894,24 +7894,24 @@
    "id": "sean-legacy",
    "name": "Sean Legacy",
    "status": "unscanned",
-   "scanned_at": 1796892033,
-   "top10_views": 5324509,
-   "median_views": 342959,
+   "scanned_at": 1797496738,
+   "top10_views": 5181164,
+   "median_views": 342976,
    "video_count": 10,
    "top_terms": [
     "nxt",
-    "royal",
     "episode",
     "main",
     "event",
     "zilla",
     "fatu",
-    "dorian"
+    "dorian",
+    "van"
    ],
    "best_video": {
     "title": "FULL MATCH: 25-Man No. 1 Contenders\u2019 Battle Royal: NXT, May 6, 2025",
     "channel": "WWE",
-    "views": 1481928,
+    "views": 1491037,
     "published": "2025-05-07",
     "id": "E6zLvntqraQ"
    },
@@ -7921,13 +7921,13 @@
    "id": "keanu-carver",
    "name": "Keanu Carver",
    "status": "unscanned",
-   "scanned_at": 1796892031,
-   "top10_views": 4905853,
-   "median_views": 308949,
+   "scanned_at": 1797496735,
+   "top10_views": 4752593,
+   "median_views": 267928,
    "video_count": 10,
    "top_terms": [
-    "nxt",
     "wwenxt",
+    "nxt",
     "prosper",
     "booker",
     "championship",
@@ -7938,11 +7938,38 @@
    "best_video": {
     "title": "Tank and EK Prosper just taught Keanu Carver a lesson \ud83d\udc4f",
     "channel": "WWE",
-    "views": 1217893,
+    "views": 1217928,
     "published": "2026-07-01",
     "id": "To7zYzk1O-Q"
    },
    "rank": 292
+  },
+  {
+   "id": "izzi-dame",
+   "name": "Izzi Dame",
+   "status": "unscanned",
+   "scanned_at": 1797496769,
+   "top10_views": 4688348,
+   "median_views": 257417,
+   "video_count": 10,
+   "top_terms": [
+    "nxt",
+    "tatum",
+    "paxley",
+    "alexa",
+    "bliss",
+    "charlotte",
+    "flair",
+    "women"
+   ],
+   "best_video": {
+    "title": "FULL MATCH: Alexa Bliss & Charlotte Flair vs. Tatum Paxley & Izzi Dame: NXT, Sept. 16, 2025",
+    "channel": "WWE NXT",
+    "views": 1604220,
+    "published": "2026-09-08",
+    "id": "XEkpMO6vsLY"
+   },
+   "rank": 293
   },
   {
    "id": "darkstate",
@@ -7969,33 +7996,6 @@
     "views": 1004836,
     "published": "2026-10-21",
     "id": "4uvvHKtT5eg"
-   },
-   "rank": 293
-  },
-  {
-   "id": "izzi-dame",
-   "name": "Izzi Dame",
-   "status": "unscanned",
-   "scanned_at": 1796978337,
-   "top10_views": 4623938,
-   "median_views": 252108,
-   "video_count": 10,
-   "top_terms": [
-    "nxt",
-    "tatum",
-    "paxley",
-    "alexa",
-    "bliss",
-    "charlotte",
-    "flair",
-    "women"
-   ],
-   "best_video": {
-    "title": "FULL MATCH: Alexa Bliss & Charlotte Flair vs. Tatum Paxley & Izzi Dame: NXT, Sept. 16, 2025",
-    "channel": "WWE NXT",
-    "views": 1566797,
-    "published": "2026-09-08",
-    "id": "XEkpMO6vsLY"
    },
    "rank": 294
   },
@@ -8085,24 +8085,24 @@
    "id": "karmen-petrovic",
    "name": "Karmen Petrovic",
    "status": "unscanned",
-   "scanned_at": 1796978331,
-   "top10_views": 3303394,
-   "median_views": 272545,
+   "scanned_at": 1797496762,
+   "top10_views": 3359094,
+   "median_views": 273188,
    "video_count": 10,
    "top_terms": [
     "aaa",
-    "nxt",
     "perros",
     "del",
     "mal",
     "lucha",
-    "attack",
-    "june"
+    "nxt",
+    "main",
+    "event"
    ],
    "best_video": {
     "title": "ESPECTACULAR llegada de Los Perros del Mal: AAA Triplemania CDMX highlights, 13 de septiembre",
     "channel": "Lucha Libre AAA",
-    "views": 768490,
+    "views": 777181,
     "published": "2026-09-15",
     "id": "O9zrWNXhh_0"
    },
@@ -8112,9 +8112,9 @@
    "id": "dion-lennox",
    "name": "Dion Lennox",
    "status": "unscanned",
-   "scanned_at": 1796892015,
-   "top10_views": 3274214,
-   "median_views": 211331,
+   "scanned_at": 1797496719,
+   "top10_views": 3219464,
+   "median_views": 211752,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8123,13 +8123,13 @@
     "wwenxt",
     "myles",
     "borne",
-    "broken",
-    "joe"
+    "joe",
+    "hendry"
    ],
    "best_video": {
     "title": "Cruz Montana really let Dion Lennox get to him \ud83d\ude2e\u200d\ud83d\udca8 #WWENXT",
     "channel": "WWE",
-    "views": 733423,
+    "views": 733542,
     "published": "2026-10-21",
     "id": "3cO_-hqxbcc"
    },
@@ -8248,9 +8248,9 @@
    "id": "kali-armstrong",
    "name": "Kali Armstrong",
    "status": "unscanned",
-   "scanned_at": 1796978340,
-   "top10_views": 2699016,
-   "median_views": 194750,
+   "scanned_at": 1797496771,
+   "top10_views": 2697053,
+   "median_views": 197032,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8258,18 +8258,45 @@
     "jordan",
     "wwenxt",
     "evolve",
-    "kendal",
-    "grey",
-    "her"
+    "her",
+    "aug",
+    "are"
    ],
    "best_video": {
     "title": "Kelani Jordan and Kali Armstrong are RELENTLESS! \ud83d\ude33 #WWENXT",
     "channel": "WWE",
-    "views": 879015,
+    "views": 879206,
     "published": "2026-08-12",
     "id": "EOT4J6jYlqw"
    },
    "rank": 304
+  },
+  {
+   "id": "brooks-jensen",
+   "name": "Brooks Jensen",
+   "status": "unscanned",
+   "scanned_at": 1797496730,
+   "top10_views": 2490281,
+   "median_views": 139434,
+   "video_count": 10,
+   "top_terms": [
+    "nxt",
+    "sept",
+    "shawn",
+    "michaels",
+    "capehart",
+    "reaction",
+    "huang",
+    "capitol"
+   ],
+   "best_video": {
+    "title": "Brooks and Capehart on the reaction to Huang\u2019s Capitol Hill testimony",
+    "channel": "PBS NewsHour",
+    "views": 866308,
+    "published": "2026-12-04",
+    "id": "hIQKfGRkKDQ"
+   },
+   "rank": 305
   },
   {
    "id": "wrenqcc",
@@ -8296,33 +8323,6 @@
     "views": 571357,
     "published": "2025-12-10",
     "id": "pSNOZnFaHKY"
-   },
-   "rank": 305
-  },
-  {
-   "id": "brooks-jensen",
-   "name": "Brooks Jensen",
-   "status": "unscanned",
-   "scanned_at": 1796892026,
-   "top10_views": 1726559,
-   "median_views": 127936,
-   "video_count": 10,
-   "top_terms": [
-    "nxt",
-    "sept",
-    "shawn",
-    "michaels",
-    "josh",
-    "briggs",
-    "kiana",
-    "james"
-   ],
-   "best_video": {
-    "title": "Kiana James plants a kiss on Brooks Jensen: WWE NXT, March 28, 2023",
-    "channel": "WWE",
-    "views": 382907,
-    "published": "2023-03-29",
-    "id": "3Is1KwR_NEE"
    },
    "rank": 306
   },
@@ -8357,9 +8357,9 @@
    "id": "saquon-shugars",
    "name": "Saquon Shugars",
    "status": "unscanned",
-   "scanned_at": 1796892022,
-   "top10_views": 1599611,
-   "median_views": 114593,
+   "scanned_at": 1797496726,
+   "top10_views": 1603108,
+   "median_views": 114610,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8374,7 +8374,7 @@
    "best_video": {
     "title": "Saquon Shugars with the distraction \ud83d\ude31 #WWENXT",
     "channel": "WWE",
-    "views": 362278,
+    "views": 362356,
     "published": "2026-07-08",
     "id": "IOUUJsYOuis"
    },
@@ -8384,13 +8384,13 @@
    "id": "dorian-van-dux",
    "name": "Dorian Van Dux",
    "status": "unscanned",
-   "scanned_at": 1796978323,
-   "top10_views": 1501087,
-   "median_views": 82636,
+   "scanned_at": 1797496753,
+   "top10_views": 1560710,
+   "median_views": 87108,
    "video_count": 10,
    "top_terms": [
-    "sean",
     "legacy",
+    "sean",
     "nxt",
     "birthright",
     "wwenxt",
@@ -8401,7 +8401,7 @@
    "best_video": {
     "title": "FULL EPISODE: Maxxine Dupri vs. Roxanne Perez; Giulia vs. Jordynne Grace: Main Event, June 11, 2026",
     "channel": "WWE",
-    "views": 387751,
+    "views": 388641,
     "published": "2026-06-12",
     "id": "WDk5RmTFuKs"
    },
@@ -8411,9 +8411,9 @@
    "id": "layla-diggs",
    "name": "Layla Diggs",
    "status": "unscanned",
-   "scanned_at": 1796978345,
-   "top10_views": 1264713,
-   "median_views": 102726,
+   "scanned_at": 1797496776,
+   "top10_views": 1267169,
+   "median_views": 103552,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8428,7 +8428,7 @@
    "best_video": {
     "title": "FULL EPISODE: Bayley & Lyra Valkyria vs. Kali Armstrong & Layla Diggs: WWE Main Event, June 18, 2026",
     "channel": "WWE",
-    "views": 260096,
+    "views": 260710,
     "published": "2026-06-19",
     "id": "7cYr805q4f8"
    },
@@ -8438,9 +8438,9 @@
    "id": "kale-dixon",
    "name": "Kale Dixon",
    "status": "unscanned",
-   "scanned_at": 1796892029,
-   "top10_views": 1253054,
-   "median_views": 81598,
+   "scanned_at": 1797496733,
+   "top10_views": 1255088,
+   "median_views": 81606,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8455,7 +8455,7 @@
    "best_video": {
     "title": "Bron Breakker sends Kale Dixon to the hospital: Raw highlights, May 20, 2024",
     "channel": "WWE",
-    "views": 482199,
+    "views": 482363,
     "published": "2024-05-21",
     "id": "wIOrWEe6ZT4"
    },
@@ -8465,9 +8465,9 @@
    "id": "uriah-connors",
    "name": "Uriah Connors",
    "status": "unscanned",
-   "scanned_at": 1796892045,
-   "top10_views": 1071677,
-   "median_views": 94443,
+   "scanned_at": 1797496751,
+   "top10_views": 1073534,
+   "median_views": 94466,
    "video_count": 10,
    "top_terms": [
     "nxt",
@@ -8482,7 +8482,7 @@
    "best_video": {
     "title": "Zilla Fatu, Sean Legacy and EK Prosper vs. BirthRight: NXT highlights, Sept. 22, 2026",
     "channel": "WWE",
-    "views": 205924,
+    "views": 206690,
     "published": "2026-09-23",
     "id": "bjKj6L6DWSs"
    },
@@ -8516,12 +8516,39 @@
    "rank": 313
   },
   {
+   "id": "brad-baylor",
+   "name": "Brad Baylor",
+   "status": "unscanned",
+   "scanned_at": 1797496745,
+   "top10_views": 615556,
+   "median_views": 53131,
+   "video_count": 10,
+   "top_terms": [
+    "nxt",
+    "vanity",
+    "project",
+    "tag",
+    "team",
+    "title",
+    "feb",
+    "myles"
+   ],
+   "best_video": {
+    "title": "Brad Baylor from HIGH ABOVE \ud83e\ude9c",
+    "channel": "WWE",
+    "views": 105474,
+    "published": "2026-12-13",
+    "id": "xBR6Ry3xrl8"
+   },
+   "rank": 314
+  },
+  {
    "id": "osiris-griffin",
    "name": "Osiris Griffin",
    "status": "unscanned",
-   "scanned_at": 1796892020,
-   "top10_views": 500092,
-   "median_views": 34054,
+   "scanned_at": 1797496723,
+   "top10_views": 502024,
+   "median_views": 34056,
    "video_count": 10,
    "top_terms": [
     "darkstate",
@@ -8536,36 +8563,9 @@
    "best_video": {
     "title": "Osiris Griffin is DOWN and DarkState is ready to take matters into their own hands! \ud83d\ude24 #WWENXT",
     "channel": "WWE",
-    "views": 147120,
+    "views": 147168,
     "published": "2026-03-04",
     "id": "eZJvSm08SX8"
-   },
-   "rank": 314
-  },
-  {
-   "id": "brad-baylor",
-   "name": "Brad Baylor",
-   "status": "unscanned",
-   "scanned_at": 1796892040,
-   "top10_views": 493444,
-   "median_views": 43747,
-   "video_count": 10,
-   "top_terms": [
-    "nxt",
-    "tag",
-    "vanity",
-    "project",
-    "team",
-    "swipe",
-    "right",
-    "myles"
-   ],
-   "best_video": {
-    "title": "Myles Borne & Tavion Heights vs. The Vanity Project | NXT Tag Title Match: Heatwave 2026 highlights",
-    "channel": "WWE",
-    "views": 76872,
-    "published": "2026-08-30",
-    "id": "OA9zPgq_UXw"
    },
    "rank": 315
   },
