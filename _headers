@@ -1,0 +1,3 @@
+/game/index.wasm
+  Content-Type: application/wasm
+  Content-Encoding: gzip
