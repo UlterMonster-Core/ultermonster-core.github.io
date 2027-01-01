@@ -90,28 +90,43 @@ body {
 		</noscript>
 
 		<div id="status">
-			<img id="status-splash" src="index.png" alt="">
+			<div id="status-splash" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-family:Georgia,'Times New Roman',serif;">
+				<div style="font-size:3rem;letter-spacing:0.35em;color:#e8c476;text-shadow:0 2px 18px rgba(232,196,118,0.45);">AURELION</div>
+				<div style="font-size:1.1rem;letter-spacing:0.6em;color:#9fd8d2;margin-top:0.4rem;">CAPITAL</div>
+				<div style="font-size:0.85rem;letter-spacing:0.2em;color:#b8b8b8;margin-top:1.2rem;font-family:Arial,sans-serif;">Entering the capital…</div>
+			</div>
 			<progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
 		<script>
 		// Cloudflare Pages 25MiB/file limit: index.wasm is stored gzipped (8MB).
-		// Pages strips Content-Encoding, so decompress in-browser before Godot loads it.
+		// Cloudflare ALSO gzips on the wire and sets Content-Encoding, so the
+		// browser transparently removes one layer and the body Godot receives
+		// is still gzip data. Always sniff the magic bytes (never trust the
+		// Content-Encoding header) and decompress until real wasm remains.
 		(function () {
 			const origFetch = window.fetch.bind(window);
 			window.fetch = async function (input, init) {
 				const url = typeof input === 'string' ? input : ((input && input.url) || '');
 				const resp = await origFetch(input, init);
-				if (url.indexOf('index.wasm') !== -1 && 'DecompressionStream' in window && !resp.headers.get('content-encoding')) {
-					const buf = await resp.arrayBuffer();
-					const magic = new Uint8Array(buf.slice(0, 2));
-					if (magic[0] === 0x1f && magic[1] === 0x8b) {
+				if (url.indexOf('index.wasm') !== -1 && 'DecompressionStream' in window) {
+					let buf = await resp.arrayBuffer();
+					for (let i = 0; i < 3; i++) {
+						const magic = new Uint8Array(buf.slice(0, 2));
+						if (magic[0] !== 0x1f || magic[1] !== 0x8b) {
+							break;
+						}
 						const ds = new DecompressionStream('gzip');
-						const stream = new Blob([buf]).stream().pipeThrough(ds);
-						return new Response(stream, { status: 200, headers: { 'Content-Type': 'application/wasm' } });
+						buf = await new Response(new Blob([buf]).stream().pipeThrough(ds)).arrayBuffer();
 					}
-					return new Response(buf, { status: 200, headers: { 'Content-Type': 'application/wasm' } });
+					return new Response(buf, {
+						status: 200,
+						headers: {
+							'Content-Type': 'application/wasm',
+							'Content-Length': String(buf.byteLength),
+						},
+					});
 				}
 				return resp;
 			};
