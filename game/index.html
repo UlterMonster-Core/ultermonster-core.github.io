@@ -95,6 +95,28 @@ body {
 			<div id="status-notice"></div>
 		</div>
 
+		<script>
+		// Cloudflare Pages 25MiB/file limit: index.wasm is stored gzipped (8MB).
+		// Pages strips Content-Encoding, so decompress in-browser before Godot loads it.
+		(function () {
+			const origFetch = window.fetch.bind(window);
+			window.fetch = async function (input, init) {
+				const url = typeof input === 'string' ? input : ((input && input.url) || '');
+				const resp = await origFetch(input, init);
+				if (url.indexOf('index.wasm') !== -1 && 'DecompressionStream' in window && !resp.headers.get('content-encoding')) {
+					const buf = await resp.arrayBuffer();
+					const magic = new Uint8Array(buf.slice(0, 2));
+					if (magic[0] === 0x1f && magic[1] === 0x8b) {
+						const ds = new DecompressionStream('gzip');
+						const stream = new Blob([buf]).stream().pipeThrough(ds);
+						return new Response(stream, { status: 200, headers: { 'Content-Type': 'application/wasm' } });
+					}
+					return new Response(buf, { status: 200, headers: { 'Content-Type': 'application/wasm' } });
+				}
+				return resp;
+			};
+		}());
+		</script>
 		<script src="index.js"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11101200,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
