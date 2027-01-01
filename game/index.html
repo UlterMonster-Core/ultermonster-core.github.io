@@ -76,8 +76,8 @@ body {
 	z-index: 1;
 }
 		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
-<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png?v=20270101-3" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png?v=20270101-3"/>
 
 	</head>
 	<body>
@@ -105,10 +105,27 @@ body {
 		// browser transparently removes one layer and the body Godot receives
 		// is still gzip data. Always sniff the magic bytes (never trust the
 		// Content-Encoding header) and decompress until real wasm remains.
+		// Cache-busting: every subresource is requested with ?v=<version> so a
+		// plain reopen (no Ctrl+F5) always loads the current build — Edge was
+		// serving stale cached index.pck/wasm even after a hard refresh.
+		// BUMP ON EVERY REPUBLISH: replace the version string everywhere in
+		// this file (icon links, index.js script tag, GAME_VERSION below).
+		const GAME_VERSION = '20270101-3';
 		(function () {
+			const versioned = function (url) {
+				if (/(^|\/)index\.(wasm|pck|js|audio\.worklet\.js|icon\.png|apple-touch-icon\.png|png)(\?|$)/.test(url) && url.indexOf('v=') === -1) {
+					return url + (url.indexOf('?') === -1 ? '?' : '&') + 'v=' + GAME_VERSION;
+				}
+				return url;
+			};
 			const origFetch = window.fetch.bind(window);
 			window.fetch = async function (input, init) {
-				const url = typeof input === 'string' ? input : ((input && input.url) || '');
+				let url = typeof input === 'string' ? input : ((input && input.url) || '');
+				const vurl = versioned(url);
+				if (vurl !== url) {
+					input = typeof input === 'string' ? vurl : new Request(vurl, input);
+					url = vurl;
+				}
 				const resp = await origFetch(input, init);
 				if (url.indexOf('index.wasm') !== -1 && 'DecompressionStream' in window) {
 					let buf = await resp.arrayBuffer();
@@ -130,9 +147,16 @@ body {
 				}
 				return resp;
 			};
+			// Audio worklet is loaded via addModule(), not fetch — version it too.
+			if (window.AudioWorklet && AudioWorklet.prototype.addModule) {
+				const origAddModule = AudioWorklet.prototype.addModule;
+				AudioWorklet.prototype.addModule = function (url, options) {
+					return origAddModule.call(this, versioned(String(url)), options);
+				};
+			}
 		}());
 		</script>
-		<script src="index.js"></script>
+		<script src="index.js?v=20270101-3"></script>
 		<script>
 const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11116608,"index.wasm":35376909},"focusCanvas":true,"gdextensionLibs":[]};
 const GODOT_THREADS_ENABLED = false;
